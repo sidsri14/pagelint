@@ -1,0 +1,32 @@
+{
+  "name": "pagelint",
+  "version": "0.1.0",
+  "description": "Check pagination contracts: unstable offsets, unbounded page sizes, cursors that miss their sort keys",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "pagelint": "bin/pagelint.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "pagination",
+    "api",
+    "cursor",
+    "offset",
+    "linter",
+    "correctness"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}

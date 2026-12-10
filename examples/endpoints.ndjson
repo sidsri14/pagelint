@@ -1,0 +1,3 @@
+﻿{"path":"/orders","strategy":"offset","sort_keys":["id"],"default_limit":20,"max_limit":100}
+{"path":"/events","strategy":"offset","sort_keys":[],"default_limit":50,"max_limit":null}
+{"path":"/audit-log","strategy":"cursor","sort_keys":["created_at","id"],"cursor_fields":["created_at"],"default_limit":500,"max_limit":1000}
